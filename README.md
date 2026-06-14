@@ -2,6 +2,13 @@
 
 **The deep-MOND limit as a Newton–Hooke contraction of de Sitter spacetime.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20686115.svg)](https://doi.org/10.5281/zenodo.20686115)
+
+> **Paper & archive:** the letter (PDF + LaTeX source) and a frozen snapshot
+> of this code are permanently archived on Zenodo:
+> [10.5281/zenodo.20686115](https://doi.org/10.5281/zenodo.20686115).
+> Please cite the DOI.
+
 This repository contains the complete, reproducible analysis chain behind the
 conjecture that Milgrom's deep-MOND scaling limit (G→0, a₀→∞, Ga₀ fixed)
 coincides with the Inönü–Wigner contraction taking the de Sitter group to the
